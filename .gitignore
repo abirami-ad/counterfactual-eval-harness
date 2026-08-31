@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Scratch/leftover artifacts from local demo runs (not part of the deliverable)
+examples/target_repos/
+examples/_demo_succeed.py
+
+# OS cruft
+.DS_Store
