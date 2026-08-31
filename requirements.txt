@@ -1,0 +1,6 @@
+GitPython>=3.1.43
+pytest>=8.0.0
+
+# Optional upgrades (not required for the dummy-agent simulation):
+# tiktoken>=0.7.0      # accurate token counts for OpenAI-family models
+# litellm>=1.40.0      # unified token counting + up-to-date pricing across providers
