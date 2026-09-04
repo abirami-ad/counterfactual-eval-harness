@@ -1,0 +1,38 @@
+{
+  "baseline": {
+    "path": "baseline",
+    "final_status": "success",
+    "stopped_early": false,
+    "stop_reason": null,
+    "duration_seconds": 0.54,
+    "tool_call_count": 4,
+    "input_tokens": 208,
+    "output_tokens": 1324,
+    "total_tokens": 1532,
+    "token_cost_usd": 0.020484,
+    "compute_cost_usd": 0.000324,
+    "total_cost_usd": 0.020808
+  },
+  "governed": {
+    "path": "governed",
+    "final_status": "stopped_by_policy",
+    "stopped_early": true,
+    "stop_reason": "Last 3 tool calls failed consecutively (possible unrecoverable loop).",
+    "duration_seconds": 0.305,
+    "tool_call_count": 3,
+    "input_tokens": 156,
+    "output_tokens": 1240,
+    "total_tokens": 1396,
+    "token_cost_usd": 0.019068,
+    "compute_cost_usd": 0.000183,
+    "total_cost_usd": 0.019251
+  },
+  "savings": {
+    "time_saved_seconds": 0.235,
+    "pct_time_saved": 43.52,
+    "tokens_saved": 136,
+    "cost_saved_usd": 0.001557,
+    "pct_cost_saved": 7.48,
+    "governance_verdict": "REVIEW_NEEDED_BASELINE_SUCCEEDED"
+  }
+}
